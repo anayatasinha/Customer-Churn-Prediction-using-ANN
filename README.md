@@ -1,20 +1,25 @@
 # 💳 Credit Card Customer Churn Prediction
 
-A Machine Learning project that predicts whether a bank customer is likely to **churn (leave)** or **stay** based on their demographic, financial, and banking-related information.
+>  💻 **This project was developed and executed on Kaggle Notebook.**
 
-## 📌 Project Overview
+This project predicts whether a bank customer is likely to **churn (leave)** or **stay** based on their demographic, financial, and banking-related information.
 
-This project includes:
+## 📌 Overview
+
+Customer churn is an important challenge for banks. This project analyzes customer data, performs exploratory data analysis, preprocesses the data, and builds an Artificial Neural Network (ANN) to predict customer churn.
+
+## 🔍 Key Steps
 
 - Exploratory Data Analysis (EDA)
-- Data preprocessing & feature encoding
-- Feature scaling using StandardScaler
+- Data preprocessing
+- Categorical feature encoding
+- Feature scaling
 - Artificial Neural Network (ANN) model
 - Model evaluation and visualization
 
-## 📊 Features
+## 📊 Dataset
 
-The model uses features such as:
+The dataset contains customer information such as:
 
 - Credit Score
 - Geography
@@ -27,7 +32,7 @@ The model uses features such as:
 - Active Membership
 - Estimated Salary
 
-**Target:** `Exited`
+**Target Variable:** `Exited`
 
 - `0` → Customer stayed
 - `1` → Customer churned
@@ -38,29 +43,11 @@ The model uses features such as:
 
 - Activation: ReLU & Sigmoid
 - Optimizer: Adam
-- Loss: Binary Crossentropy
+- Loss Function: Binary Crossentropy
 - Metric: Accuracy
 
-## 📈 Evaluation
+Training and validation **loss and accuracy curves** are also used to visualize model performance.
 
-The model is evaluated using:
+## 🛠️ Technologies
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-- ROC-AUC
-
-## 🛠️ Tech Stack
-
-`Python` • `Pandas` • `NumPy` • `Matplotlib` • `Seaborn` • `Scikit-learn` • `TensorFlow/Keras`
-
-## 📂 Project Structure
-
-```text
-Credit-Card-Churn-Prediction/
-│
-├── Credit_Card_Churn_Prediction.ipynb
-├── README.md
-└── requirements.txt
+`Python` • `Pandas` • `NumPy` • `Matplotlib` • `Seaborn` • `Scikit-learn` • `TensorFlow/Keras` • `Kaggle`
